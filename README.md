@@ -35,6 +35,10 @@ Browse, edit and back up your photos in an app that mixes Photos and WoofMusic.
 
 You need iOS 26 or later.
 
+**From the Flarestore source (easiest):** open https://woof-cloud.wolflasky.workers.dev/woofphoto on your iPhone and tap **Add to SideStore** or **Add to AltStore**, or add `https://woof-cloud.wolflasky.workers.dev/flarestore/source.json` as a source by hand. Install the app from there; updates arrive the same way.
+
+**Or build your own:**
+
 1. Open the **Actions** tab of this repository and run the **Native app** workflow.
 2. Download the `WoofPhoto-native` artifact from the finished run. It holds `WoofPhoto.ipa` and expires after one day.
 3. Sign and install it with FlareStore. Keep the bundle ID `com.laskywolf.woofphoto`.

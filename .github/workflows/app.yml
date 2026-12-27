@@ -10,7 +10,7 @@ jobs:
   build:
     runs-on: macos-26
     steps:
-      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd  # v6.0.2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
 
       - uses: maxim-lobanov/setup-xcode@ed7a3b1fda3918c0306d1b724322adc0b8cc0a90  # v1.7.0
         with:
@@ -45,14 +45,14 @@ jobs:
           cp -R build/Build/Products/Release-iphoneos/WoofPhoto.app Payload/
           zip -qr WoofPhoto.ipa Payload
 
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         with:
           name: WoofPhoto-native
           path: WoofPhoto.ipa
           retention-days: 1
 
       # Turns the addresses in a crash report back into function names.
-      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a  # v7.0.1
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         with:
           name: WoofPhoto-dSYM
           path: build/Build/Products/Release-iphoneos/WoofPhoto.app.dSYM

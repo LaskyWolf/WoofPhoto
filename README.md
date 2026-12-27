@@ -11,6 +11,9 @@ Browse, edit and back up your photos in an app that mixes Photos and WoofMusic.
 
 </div>
 
+> [!WARNING]
+> **Early stage.** WoofPhoto is a personal project, provided as is, without any warranty. Expect bugs and missing features.
+
 ## Highlights
 
 | | |
@@ -41,9 +44,9 @@ You need iOS 26 or later.
 
 1. Open the **Actions** tab of this repository and run the **Native app** workflow.
 2. Download the `WoofPhoto-native` artifact from the finished run. It holds `WoofPhoto.ipa` and expires after one day.
-3. Sign and install it with FlareStore. Keep the bundle ID `com.laskywolf.woofphoto`.
+3. Sideload it with a tool that re-signs apps with your Apple ID, such as SideStore or AltStore. Keep the bundle ID `com.laskywolf.woofphoto`.
 
-## Build on a Mac
+### Build on a Mac
 
 You need Xcode 26 and [XcodeGen](https://github.com/yonaskolb/XcodeGen).
 
@@ -71,3 +74,18 @@ WoofPhotoWidget/    Featured Photos widget
 ShareExtension/     "Upload to Immich" share extension
 project.yml         XcodeGen project definition
 ```
+
+## My projects
+
+| Project | What it is |
+| --- | --- |
+| [WoofMusic](https://github.com/LaskyWolf/WoofMusic) | YouTube Music client for iPhone |
+| [WoofMusic Desktop](https://github.com/LaskyWolf/WoofMusicDesktop) | YouTube Music client for Linux and Windows, the companion of WoofMusic |
+| [WoofPlay](https://github.com/LaskyWolf/WoofPlay) | Video player for iPhone: YouTube, Twitch, your own files and torrents |
+| **WoofPhoto** (this one) | iPhone client for your Immich photo server |
+| [Flarestore](https://github.com/LaskyWolf/flarestore) | SideStore and AltStore source that installs and updates the Woof apps |
+| [HowlStore](https://github.com/LaskyWolf/howlstore) | Software store and system updater for Arch Linux, CachyOS, Fedora and Debian |
+| [HowlPeek](https://github.com/LaskyWolf/howlpeek) | Quick file previews for KDE Plasma: select a file in Dolphin and press Space |
+| [Yiff 'Em All](https://github.com/LaskyWolf/yiff-em-all) | Finds the pictures you saved on Telegram, Twitter and Bluesky on e621 and favorites them |
+| [KDE Connect fork](https://github.com/LaskyWolf/kdeconnect-ios) | KDE Connect for iPhone, with media control, PC volume and screen lock |
+| [Swiftgram fork](https://github.com/LaskyWolf/Telegram-iOS) | Unofficial Telegram client for iPhone, without ads and without Swiftgram's own server |
